@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Monad
+Comment=Start Monad desktop
+Exec=$HOME/.local/bin/monad-session
+Type=Application
+DesktopNames=monad
